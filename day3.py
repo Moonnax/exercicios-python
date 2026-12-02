@@ -31,3 +31,9 @@ print (f"category: {ticket["category"]}")
 print (f"days open: {ticket["days_open"]}")
 print (f"prioridade: {prioridade}")
 print ("-"*60)
+
+
+# i created the basic ticket variables using a dictionary. I classified the ticket priotity  
+# using if elif and else statements, based on category and days_open fields
+#after that, i printed all the results with formatted output desing, using repeated symbols to create a better 
+# visual layout.
