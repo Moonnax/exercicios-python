@@ -18,3 +18,8 @@ elif somapedro < somajoao:
         print (f"joao gastou mais que pedro","joao:", (somajoao), "pedro", (somapedro))
 else:
      print ("ambos gastaram o mesmo valor")
+
+
+#today i created a program that calculates who spent more money, its simple: the user needs to input the expenses
+#for each person they want to compare, and the program will adds up all the values and returns a presonalized message saying who spent more
+# i used lists, the sum, fucntion, print, and conditional statements, as like if elif and else. 
